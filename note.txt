@@ -1,0 +1,8 @@
+What is this project?
+	I want this project to be a learning experience and testing an idea I have.
+
+What is this project about?
+	A edge dectection program that uses opencv and frame subtraction. 
+
+What framework I want to use
+	Python, Opencv, numpy
